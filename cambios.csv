@@ -1015,3 +1015,8 @@
 "03/12/2026","xbox","Modificado","4000016623","","","","","","","","","","","SD","HD"
 "03/12/2026","xbox","Modificado","4000016626","","","","","","","","","","","SD","HD"
 "03/12/2026","xbox","Modificado","4000016691","","","","","","","","","","","SD","HD"
+"05/12/2026","DIFUSION","Añadido","5162","","5162","","P20OTT","","Pruebas 20 SD_OTT","","https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/P20OTT","","http://test20-dash-movistarplus.emisiondof6.com/manifest.mpd","","SD"
+"05/12/2026","DIFUSION","Eliminado","5573","5573","","CHILE","","TV Chile","","https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHILE","","http://canalesabr-dash-movistarplus.emisiondof6.com/manifest.mpd","","HD",""
+"05/12/2026","DIFUSION","Eliminado","5596","5596","","TPA","","TPA","","https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/TPA","","http://canalesabr-dash-movistarplus.emisiondof6.com/manifest.mpd","","HD",""
+"05/12/2026","ps4","Añadido","4000005162","","4000005162","","P20OTT","","Pruebas 20 SD_OTT","","","","http://test20-pry-movistarplus.emisiondof6.com/index.isml/Manifest","","SD"
+"05/12/2026","xbox","Añadido","4000005162","","4000005162","","P20OTT","","Pruebas 20 SD_OTT","","","","http://test20-pry-movistarplus.emisiondof6.com/index.isml/Manifest","","SD"
